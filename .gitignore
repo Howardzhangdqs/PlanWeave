@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.planweave/
+*.pid
+.DS_Store
+test-screenshots/
